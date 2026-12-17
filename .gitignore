@@ -1,0 +1,9 @@
+node_modules/
+shots/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+dist/
+*.zip

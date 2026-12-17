@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "eventName": "XX学院 · 逐光跑",
+    "subtitle": "2026 学院阳光跑步活动",
+    "organizer": "XX大学 XX学院",
+    "goalKm": 12500,
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-31",
+    "notice": "欢迎全院同学、教职工参加！请先完成报名，再上传每次跑步的截图，系统会自动识别里程并生成像素凭证卡；管理员审核后计入学院总里程榜单。",
+    "identities": ["本科生", "研究生", "教职工"],
+    "politicalStatuses": ["中共党员", "中共预备党员", "共青团员", "民主党派", "无党派人士", "群众"],
+    "dailyKmLimit": 8,
+    "recentDays": 3,
+    "autoReview": true,
+    "checkMap": true,
+    "allowPhotos": true,
+    "photoAffectsKm": false
+  },
+  "rules": {
+    "uniquePerStudentPerDay": true,
+    "dateWindow": { "min": "2026-12-14", "max": "2026-12-16", "today": "2026-12-16", "days": 3 },
+    "dailyKmLimit": 8,
+    "autoReview": true,
+    "checkMap": true
+  },
+  "incentive": {
+    "pixelSoldierCount": 58,
+    "soldierCountCurve": "exponential",
+    "flagBearerRule": "previous-day-top-km",
+    "progressBar": "approvedKm / goalKm"
+  }
+}
