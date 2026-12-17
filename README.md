@@ -19,10 +19,10 @@ Agent Skills 是带 `SKILL.md` 的文件夹，把本仓库放进助手的 skills
 
 ```bash
 # WorkBuddy 用户级技能
-git clone https://github.com/<your-name>/campus-run-site-builder.git ~/.workbuddy/skills/campus-run-site-builder
+git clone https://github.com/hsysj304/campus-run-site-builder.git ~/.workbuddy/skills/campus-run-site-builder
 
 # 或 CodeBuddy / Claude Code 等支持 Agent Skills 的环境
-git clone https://github.com/<your-name>/campus-run-site-builder.git ~/.claude/skills/campus-run-site-builder
+git clone https://github.com/hsysj304/campus-run-site-builder.git ~/.claude/skills/campus-run-site-builder
 ```
 
 也可以直接下载本仓库的 zip 解压到上述目录；或上传到支持 skills 的平台（如 WorkBuddy 技能管理）中使用。
